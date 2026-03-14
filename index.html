@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora DOM</title>
+</head>
+<body>
+
+    <div id="calculadora">
+        <input type="text" id="pantalla" readonly>
+        
+        <button id="btn7" onclick="agregar('7')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">7</button>
+        <button id="btn8" onclick="agregar('8')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">8</button>
+        <button id="btn9" onclick="agregar('9')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">9</button>
+        <button id="btnDiv" onclick="agregar('/')" onmouseover="cambiarOperador(this)" onmouseout="cambiarNormal(this)">/</button>
+        
+        <button id="btn4" onclick="agregar('4')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">4</button>
+        <button id="btn5" onclick="agregar('5')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">5</button>
+        <button id="btn6" onclick="agregar('6')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">6</button>
+        <button id="btnMult" onclick="agregar('*')" onmouseover="cambiarOperador(this)" onmouseout="cambiarNormal(this)">*</button>
+        
+        <button id="btn1" onclick="agregar('1')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">1</button>
+        <button id="btn2" onclick="agregar('2')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">2</button>
+        <button id="btn3" onclick="agregar('3')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">3</button>
+        <button id="btnRest" onclick="agregar('-')" onmouseover="cambiarOperador(this)" onmouseout="cambiarNormal(this)">-</button>
+        
+        <button id="btnC" onclick="borrar()" onmouseover="cambiarBorrar(this)" onmouseout="cambiarNormal(this)">C</button>
+        <button id="btn0" onclick="agregar('0')" onmouseover="cambiarHover(this)" onmouseout="cambiarNormal(this)">0</button>
+        <button id="btnIgual" onclick="mensajeIgual()" onmouseover="cambiarIgual(this)" onmouseout="cambiarNormal(this)">=</button>
+        <button id="btnSum" onclick="agregar('+')" onmouseover="cambiarOperador(this)" onmouseout="cambiarNormal(this)">+</button>
+    </div>
+
+    <script src="calculadora.js"></script>
+</body>
+</html>
